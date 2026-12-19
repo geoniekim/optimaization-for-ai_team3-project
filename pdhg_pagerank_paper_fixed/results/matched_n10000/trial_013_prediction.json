@@ -1,0 +1,10 @@
+{
+  "prep_sec": 0.05610280018299818,
+  "forward_sec": 0.039640399627387524,
+  "postprocess_sec": 0.0009258999489247799,
+  "total_sec": 0.09666909975931048,
+  "model_train_n": 10000,
+  "model_signature": "6a50017403ab2eda",
+  "device": "cuda:0",
+  "simplex_normalized": true
+}

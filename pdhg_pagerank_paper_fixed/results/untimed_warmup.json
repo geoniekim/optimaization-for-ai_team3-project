@@ -1,0 +1,22 @@
+{
+  "benchmark_signature": "3408ab5dae0e6a90",
+  "solver_n": 32,
+  "solver_status": "TERMINATION_REASON_ITERATION_LIMIT",
+  "solver_iterations": 256,
+  "solver_setup_and_call_sec": 0.004481100011616945,
+  "actual_solver_call_sec": 0.0041971998289227486,
+  "lp_setup_sec": 0.00028249993920326233,
+  "nn_training_sample": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\클로드용\\pdhg_pagerank_paper_fixed\\labels\\n1000\\train\\0000_seed3773957727_fb5f98b4aacf1ba3.npz",
+  "nn_warmup": {
+    "prep_sec": 0.010547999758273363,
+    "forward_sec": 0.015297200065106153,
+    "postprocess_sec": 0.002678500022739172,
+    "total_sec": 0.02852369984611869,
+    "model_train_n": 1000,
+    "model_signature": "250a901edc2e56c7",
+    "device": "cuda:0",
+    "simplex_normalized": true
+  },
+  "total_warmup_wall_sec": 0.049046400003135204,
+  "excluded_from_benchmark_timing": true
+}

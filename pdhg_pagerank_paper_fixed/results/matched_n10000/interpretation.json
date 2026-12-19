@@ -1,0 +1,13 @@
+{
+  "budget_curve": "Coordinate means of actual returned budget-endpoint solutions, from deterministic fresh runs at the same ORIGINAL initialization. Not raw current iterates.",
+  "budget_zero": "Actual supplied initial x/y, before PDLP preprocessing/projection.",
+  "solver_curve": "Scalar ConvergenceInformation from a single full solve. Average candidate when present, actual returned candidate at terminal check.",
+  "terminal_extension": "Hold each final result after its stopping iteration; failed stops remain explicitly marked, not declared optimal.",
+  "ci": "Mean +/- 1.96 sample standard error across independent seeds. Coordinates are not independent MC trials.",
+  "runtime": "solver_wall_sec includes common LP/parameter/initial-point setup and native PDLP call. actual_solver_call_sec and lp_setup_sec separate these costs. Warm total adds neural preparation, forward and output postprocessing. One-time warmup, labels, plots and checkpoint replays excluded.",
+  "restart_counts": "Only restart enum values 2/3 are events; NO_RESTART=1 is excluded. Applied counts exclude selections at the terminal check, because OR-Tools checks termination before applying the selected restart. Full selections remain in restart_events.csv.",
+  "model_loading": "Model loading and one-time initialization are amortized; per-instance preprocessing is included.",
+  "success": "Only native PDLP TERMINATION_REASON_OPTIMAL. Speedup statistics use paired successful instances, with all failure counts retained.",
+  "duality": "Dual coordinate errors to one reference do not certify convergence or nonconvergence when dual solutions are nonunique.",
+  "pagerank_mean": "Because sum(x)=1, the primal coordinate mean tends to 1/n and is not a ranking-accuracy certificate."
+}

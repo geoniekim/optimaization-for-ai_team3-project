@@ -1,0 +1,150 @@
+{
+  "config": {
+    "main_sizes": [
+      1000,
+      10000,
+      100000
+    ],
+    "mechanism_sizes": [
+      5000,
+      10000,
+      20000,
+      40000
+    ],
+    "generalization_train": 10000,
+    "generalization_sizes": [
+      50000,
+      100000
+    ],
+    "train_count": 90,
+    "valid_count": 10,
+    "mc_trials": 20,
+    "epochs": 200,
+    "patience": 50,
+    "width": 64,
+    "trace_points": 24,
+    "sensitivity_test_n": 10000,
+    "sensitivity_train_n": 10000,
+    "sensitivity_trials": 20,
+    "iteration_limit": 10000000,
+    "time_limit": 36000.0,
+    "budget_replay": false,
+    "profile": "paper",
+    "seed": 20261121,
+    "degree": 3,
+    "alpha": 0.85,
+    "depth": 4,
+    "lr": 0.0001,
+    "eval_tol": 1e-08,
+    "label_method": "exact_pagerank_min_norm_dual",
+    "label_power_tol": 1e-15,
+    "threads": 1,
+    "torch_threads": 1,
+    "check_frequency": 64,
+    "device": "cuda",
+    "model_normalize": true,
+    "loss_space": "mixed",
+    "loss_dual_weight": 1.0,
+    "gradient_clip": 1.0,
+    "trace_mode": "checkpoints",
+    "save_checkpoint_vectors": false,
+    "sensitivity_factors": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      5.0
+    ]
+  },
+  "versions": {
+    "python": "3.10.22",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "networkx": "3.4.2",
+    "torch": "2.7.1+cu126",
+    "ortools": "9.14.6206",
+    "matplotlib": "3.10.9",
+    "pandas": "2.3.3"
+  },
+  "experiments": [
+    {
+      "id": "matched_n1000",
+      "kind": "size_matched",
+      "train_n": 1000,
+      "test_n": 1000
+    },
+    {
+      "id": "matched_n10000",
+      "kind": "size_matched",
+      "train_n": 10000,
+      "test_n": 10000
+    },
+    {
+      "id": "matched_n100000",
+      "kind": "size_matched",
+      "train_n": 100000,
+      "test_n": 100000
+    },
+    {
+      "id": "mechanism_n5000",
+      "kind": "mechanism",
+      "train_n": 5000,
+      "test_n": 5000
+    },
+    {
+      "id": "mechanism_n20000",
+      "kind": "mechanism",
+      "train_n": 20000,
+      "test_n": 20000
+    },
+    {
+      "id": "mechanism_n40000",
+      "kind": "mechanism",
+      "train_n": 40000,
+      "test_n": 40000
+    },
+    {
+      "id": "generalize_10000_to_50000",
+      "kind": "generalization",
+      "train_n": 10000,
+      "test_n": 50000
+    },
+    {
+      "id": "generalize_10000_to_100000",
+      "kind": "generalization",
+      "train_n": 10000,
+      "test_n": 100000
+    }
+  ],
+  "training_sizes": [
+    1000,
+    5000,
+    10000,
+    20000,
+    40000,
+    100000
+  ],
+  "test_sizes": [
+    1000,
+    5000,
+    10000,
+    20000,
+    40000,
+    50000,
+    100000
+  ],
+  "data_spec": {
+    "schema": "pagerank-exact-label-v4",
+    "alpha": 0.85,
+    "degree": 3,
+    "label_method": "exact_pagerank_min_norm_dual",
+    "label_power_tol": 1e-15,
+    "source_data_dir": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\pdhg_pagerank_paper\\datasets",
+    "networkx": "3.4.2",
+    "seed_rule": "SeedSequence(base,split,n,index)",
+    "variable_upper_bound": "inf",
+    "objective": "zero"
+  },
+  "source_paper": "https://proceedings.mlr.press/v235/li24ce.html",
+  "time_utc": "2026-11-23T02:28:10.419453+00:00"
+}

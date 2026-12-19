@@ -1,0 +1,40 @@
+{
+  "IP-S": {
+    "signature": "68493755036d2046",
+    "best_checkpoint": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\클로드용\\pdhg_iplb_paper_S\\models\\pdhg_net_IP-S_68493755036d2046_best.pt",
+    "history_csv": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\클로드용\\pdhg_iplb_paper_S\\models\\pdhg_net_IP-S_68493755036d2046_history.csv",
+    "training_figure": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\클로드용\\pdhg_iplb_paper_S\\figures\\training_IP-S_68493755036d2046.png",
+    "best_epoch": 28,
+    "completed_epochs": 58,
+    "best_valid": {
+      "valid_loss": 4.525386572140633e-08,
+      "valid_loss_x": 1.598353875920111e-08,
+      "valid_loss_y": 2.927032838329069e-08,
+      "valid_primal_obj_err": 0.0034823539666831494,
+      "valid_dual_obj_err": 0.8008815765380859,
+      "valid_relative_l2_x": 0.00685812970623374,
+      "valid_relative_l2_y_net": 0.038084850460290906,
+      "valid_relative_l2_y_native": 0.028121274337172507,
+      "valid_l2_x": 0.02222287803888321
+    }
+  },
+  "WA-S": {
+    "signature": "b2454624fae41eaa",
+    "best_checkpoint": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\클로드용\\pdhg_iplb_paper_S\\models\\pdhg_net_WA-S_b2454624fae41eaa_best.pt",
+    "history_csv": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\클로드용\\pdhg_iplb_paper_S\\models\\pdhg_net_WA-S_b2454624fae41eaa_history.csv",
+    "training_figure": "C:\\Users\\unist\\Desktop\\대학원\\인공지능 최적화\\기말 연구\\클로드용\\pdhg_iplb_paper_S\\figures\\training_WA-S_b2454624fae41eaa.png",
+    "best_epoch": 9,
+    "completed_epochs": 39,
+    "best_valid": {
+      "valid_loss": 0.0008345950278453529,
+      "valid_loss_x": 6.780581898055971e-05,
+      "valid_loss_y": 0.0007667892146855593,
+      "valid_primal_obj_err": 0.4515338890254498,
+      "valid_dual_obj_err": 49.29708023071289,
+      "valid_relative_l2_x": 0.6182845115661622,
+      "valid_relative_l2_y_net": 0.9423210978507995,
+      "valid_relative_l2_y_native": 0.9563485383987427,
+      "valid_l2_x": 2.339068126678467
+    }
+  }
+}

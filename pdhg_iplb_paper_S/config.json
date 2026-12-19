@@ -1,0 +1,271 @@
+{
+  "config": {
+    "families": [
+      "IP",
+      "WA"
+    ],
+    "scales": [
+      "S"
+    ],
+    "generalize": [],
+    "counts": {
+      "S": [
+        45,
+        5,
+        10
+      ]
+    },
+    "epochs": {
+      "S": 150
+    },
+    "patience": 30,
+    "width": 64,
+    "label_tol": {
+      "IP": 1e-06,
+      "WA": 1e-05
+    },
+    "threads": 8,
+    "time_limit": 7200.0,
+    "primal_only_ablation": true,
+    "train_scales": [
+      "S"
+    ],
+    "matched": [
+      "S"
+    ],
+    "profile": "paper_S",
+    "seed": 20261123,
+    "depth": 4,
+    "lr": 0.0001,
+    "eval_tol": 0.0001,
+    "check_frequency": 32,
+    "iteration_limit": 10000000,
+    "torch_threads": 1,
+    "device": "cuda",
+    "loss_dual_weight": 1.0,
+    "gradient_clip": 1.0,
+    "loss_obj_weight": 0.0,
+    "loss_obj_dual": false,
+    "kappa_normalize": true,
+    "kappa_method": "power",
+    "store_matrices": false,
+    "cpu_cache_megabytes": 2000,
+    "gpu_cache_megabytes": 2000
+  },
+  "versions": {
+    "python": "3.10.22",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "torch": "2.7.1+cu126",
+    "ortools": "9.14.6206",
+    "matplotlib": "3.10.9",
+    "pandas": "2.3.3"
+  },
+  "experiments": [
+    {
+      "id": "IP_S_to_S",
+      "family": "IP",
+      "train_scale": "S",
+      "test_scale": "S",
+      "kind": "matched (Table 2)",
+      "paper": {
+        "table": "Table 2",
+        "ours_time": 9.2,
+        "pdlp_time": 11.4,
+        "ours_iter": 422,
+        "pdlp_iter": 525
+      }
+    },
+    {
+      "id": "WA_S_to_S",
+      "family": "WA",
+      "train_scale": "S",
+      "test_scale": "S",
+      "kind": "matched (Table 2)",
+      "paper": {
+        "table": "Table 2",
+        "ours_time": 114.7,
+        "pdlp_time": 137.8,
+        "ours_iter": 8262,
+        "pdlp_iter": 9946
+      }
+    }
+  ],
+  "data_spec": {
+    "schema": "iplb-pdlp-label-v1",
+    "scales": {
+      "IP": {
+        "XS": {
+          "groups": [
+            {
+              "n": 100,
+              "d_min": 0.5,
+              "d_max": 0.9
+            },
+            {
+              "n": 5,
+              "d_min": 0.6,
+              "d_max": 1.0
+            }
+          ],
+          "bins": 10,
+          "resources": 20,
+          "f": 2.0
+        },
+        "S": {
+          "groups": [
+            {
+              "n": 500,
+              "d_min": 0.5,
+              "d_max": 0.9
+            },
+            {
+              "n": 25,
+              "d_min": 0.6,
+              "d_max": 1.0
+            }
+          ],
+          "bins": 50,
+          "resources": 100,
+          "f": 2.0
+        },
+        "L": {
+          "groups": [
+            {
+              "n": 1500,
+              "d_min": 0.5,
+              "d_max": 0.9
+            },
+            {
+              "n": 75,
+              "d_min": 0.6,
+              "d_max": 1.0
+            }
+          ],
+          "bins": 150,
+          "resources": 200,
+          "f": 2.0
+        }
+      },
+      "WA": {
+        "XS": {
+          "workers": [
+            {
+              "n": 100,
+              "cap_min": 0.5,
+              "cap_max": 0.8,
+              "cost": 1.0
+            },
+            {
+              "n": 100,
+              "cap_min": 0.4,
+              "cap_max": 0.8,
+              "cost": 1.0
+            }
+          ],
+          "workloads": [
+            {
+              "n": 20,
+              "load_min": 1.0,
+              "load_max": 5.0,
+              "p": [
+                0.15,
+                0.3
+              ]
+            },
+            {
+              "n": 5,
+              "load_min": 5.0,
+              "load_max": 10.0,
+              "p": [
+                0.3,
+                0.15
+              ]
+            }
+          ]
+        },
+        "S": {
+          "workers": [
+            {
+              "n": 400,
+              "cap_min": 0.5,
+              "cap_max": 0.8,
+              "cost": 1.0
+            },
+            {
+              "n": 400,
+              "cap_min": 0.4,
+              "cap_max": 0.8,
+              "cost": 1.0
+            }
+          ],
+          "workloads": [
+            {
+              "n": 80,
+              "load_min": 1.0,
+              "load_max": 5.0,
+              "p": [
+                0.15,
+                0.3
+              ]
+            },
+            {
+              "n": 20,
+              "load_min": 5.0,
+              "load_max": 10.0,
+              "p": [
+                0.3,
+                0.15
+              ]
+            }
+          ]
+        },
+        "L": {
+          "workers": [
+            {
+              "n": 1000,
+              "cap_min": 0.5,
+              "cap_max": 0.8,
+              "cost": 1.0
+            },
+            {
+              "n": 1000,
+              "cap_min": 0.4,
+              "cap_max": 0.8,
+              "cost": 1.0
+            }
+          ],
+          "workloads": [
+            {
+              "n": 200,
+              "load_min": 1.0,
+              "load_max": 5.0,
+              "p": [
+                0.15,
+                0.3
+              ]
+            },
+            {
+              "n": 20,
+              "load_min": 5.0,
+              "load_max": 10.0,
+              "p": [
+                0.3,
+                0.15
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "label_tol": {
+      "IP": 1e-06,
+      "WA": 1e-05
+    },
+    "generator": "NetSysOpt/PDHG-Net src_iplb (vectorized, same RNG order)",
+    "threads": 8,
+    "check_frequency": 32
+  },
+  "source_paper": "https://proceedings.mlr.press/v235/li24ce.html",
+  "time_utc": "2026-11-23T10:21:15.917295+00:00"
+}
