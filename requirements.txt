@@ -1,0 +1,15 @@
+# Python 3.10+ (tested with 3.10.22 on Windows 11, RTX 4080 SUPER, CUDA 12.6)
+# PyTorch: install the CUDA build that matches your driver first, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+torch>=2.1,<3            # tested 2.7.1+cu126
+numpy>=1.26,<3           # tested 2.2.6
+scipy>=1.12,<2           # tested 1.15.3
+pandas>=2.1,<4           # tested 2.3.3
+matplotlib>=3.8,<4       # tested 3.10.9
+ortools==9.14.6206       # PDLP API used here was verified with this exact version
+networkx==3.4.2          # PageRank graphs: the generator output depends on the networkx version
+
+# running the experiment notebooks (run_all.py / Jupyter)
+nbformat>=5.9            # tested 5.11.1
+nbclient>=0.10           # tested 0.11.0
+ipykernel>=6.29          # tested 7.3.0
